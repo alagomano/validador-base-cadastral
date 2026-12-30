@@ -11,3 +11,6 @@ __pycache__/
 
 # Sistema operacional
 .DS_Store
+
+# Dados locais e arquivos de referência
+data/reference
