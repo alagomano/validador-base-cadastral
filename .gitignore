@@ -1,0 +1,13 @@
+# IDE
+.idea/
+.vscode/
+
+# Ambiente virtual
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Sistema operacional
+.DS_Store
